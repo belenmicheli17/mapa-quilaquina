@@ -56,7 +56,7 @@ de la cascada ~300 m; muelle → entrada de la cascada por el sendero de la Virg
   puestos de artesanos, cerca del muelle yendo hacia La Puntilla.
 - La "zona de balnearios" es toda la costa: todo es playa.
 - Camping: hay varios cruzando el puente. Queda para otra etapa.
-- Versión de diciembre (chat "Rediseño de página web", mockup sin subir): mapa a pantalla completa
+- Versión de diciembre (publicada): mapa a pantalla completa
   y girado 90° para que se vea como llegando por el muelle (lago abajo), con zoom inicial en el muelle.
 
 ## Diseño
