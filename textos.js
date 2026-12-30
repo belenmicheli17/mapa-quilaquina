@@ -93,7 +93,7 @@ const SG = {
   "es": {
     "fuego": [
       "No hagas fuego",
-      "Es una zona muy seca y hay mucho riesgo de incendio."
+      "Es una zona muy seca y hay mucho riesgo de incendio. Si hacés fuego en un lugar no permitido, Parques Nacionales te puede multar."
     ],
     "basura": [
       "Llevate tu basura",
@@ -107,7 +107,7 @@ const SG = {
   "pt": {
     "fuego": [
       "Não faça fogo",
-      "É uma zona muito seca e há risco de incêndio."
+      "É uma zona muito seca e há risco de incêndio. Se fizer fogo em um local não permitido, o Parque Nacional pode multar você."
     ],
     "basura": [
       "Leve seu lixo",
@@ -121,7 +121,7 @@ const SG = {
   "en": {
     "fuego": [
       "No fires",
-      "This area is very dry and there is a high risk of wildfire."
+      "This area is very dry and there is a high risk of wildfire. Lighting a fire where it is not allowed can get you fined by the National Parks."
     ],
     "basura": [
       "Take your trash with you",
@@ -180,14 +180,20 @@ const TX = {
     {
       "n": "Muelle",
       "m": "Muelle",
-      "d": "Inicio y fin del recorrido · vuelta completa 1 h 30",
-      "c": [
-        "Artesanías locales",
-        "Salidas en lancha",
-        "Dulces y regionales",
-        "Fitocosmética"
-      ],
-      "x": "Acá empieza y termina la vuelta. Bahía reparada del viento. En auto se puede ir hasta La Puntilla y hasta el puente."
+      "d": "Inicio del recorrido · vuelta completa 1 h 30",
+      "c": [],
+      "x": "En auto se puede hacer la vuelta completa. Atrás tuyo, en los puestos del muelle, vas a encontrar:",
+      "k": [
+        "Salidas en lancha y pesca",
+        "Artesanías",
+        "Dulces, licores y escabeches",
+        "Cosmética natural",
+        "Piedras preciosas",
+        "Plantas y hierbas secas",
+        "Tortas fritas",
+        "Kayak y sombrillas",
+        "Stickers de Quila Quina"
+      ]
     },
     {
       "n": "Escuela 33",
@@ -205,7 +211,7 @@ const TX = {
         "Salvavidas",
         "Agua fría"
       ],
-      "x": "La punta de Quila Quina y uno de sus lugares más conocidos: playa de arena con vista abierta al lago.",
+      "x": "La punta de Quila Quina y uno de sus lugares más conocidos: playa de arena con vista abierta al lago, en una bahía reparada del viento.",
       "v": [
         "Venta ambulante",
         "Vecinos de la comunidad de Quila Quina recorren la playa con pan, tortas fritas, comidas caseras y ensalada de frutas."
@@ -216,14 +222,14 @@ const TX = {
       "m": "Desembocadura",
       "d": "550 m · 15 min",
       "c": [],
-      "x": "Playa para todos. Acá el Arroyo Grande llega al lago. Podés seguir por la playa o por el cipresal. También se practica kitesurf y windsurf."
+      "x": "Playa para todos: desde La Puntilla hasta acá es todo playa. Acá el Arroyo Grande llega al lago. Podés seguir por la playa o por el cipresal. También se practica kitesurf y windsurf."
     },
     {
       "n": "Cipresal",
       "m": "Cipresal",
       "d": "190 m · 5 min",
       "c": [],
-      "x": "Un tramo tranquilo entre cipreses, junto al arroyo. Ideal para caminar despacio y escuchar el agua."
+      "x": "Un tramo tranquilo entre cipreses, árboles nativos de la zona, junto al arroyo. Es uno de los lugares más importantes de Quila Quina. Ideal para caminar despacio y escuchar el agua."
     },
     {
       "n": "Cascada \"Arroyo Grande\"",
@@ -233,14 +239,14 @@ const TX = {
         "Artesanías locales",
         "Ingreso con aporte"
       ],
-      "x": "Llegás al rápido del Arroyo Grande. La comunidad cobra un pequeño aporte para el mantenimiento del lugar."
+      "x": "Llegás al rápido del Arroyo Grande. Hasta acá también se puede llegar en auto, después de 17 km de camino de ripio. La comunidad cobra un pequeño aporte para el mantenimiento del lugar."
     },
     {
       "n": "Virgen y agua mineral",
       "m": "Virgen y agua mineral",
       "d": "730 m · 20 min",
       "c": [],
-      "x": "Un tramo solo para caminar, lejos de los autos. Acá vas a encontrar un espacio con la Virgen y una vertiente de agua mineral natural, sin gas, que se puede tomar."
+      "x": "Un tramo solo para caminar, lejos de los autos. Acá vas a encontrar un espacio con la Virgen y una vertiente de agua mineral natural, sin gas, que se puede tomar. Es un sendero simple, pero tiene leves subidas y bajadas."
     },
     {
       "n": "Capilla y cabalgatas",
@@ -256,14 +262,20 @@ const TX = {
     {
       "n": "Cais",
       "m": "Cais",
-      "d": "Início e fim do circuito · volta completa 1 h 30",
-      "c": [
-        "Artesanato local",
-        "Passeios de lancha",
-        "Doces e regionais",
-        "Fitocosmética"
-      ],
-      "x": "Aqui começa e termina o circuito. Baía protegida do vento. De carro dá para ir até La Puntilla e até a ponte."
+      "d": "Início do circuito · volta completa 1 h 30",
+      "c": [],
+      "x": "De carro dá para fazer a volta completa. Atrás de você, nas barracas do cais, você vai encontrar:",
+      "k": [
+        "Passeios de lancha e pesca",
+        "Artesanato",
+        "Doces, licores e conservas",
+        "Cosméticos naturais",
+        "Pedras preciosas",
+        "Plantas e ervas secas",
+        "Tortas fritas",
+        "Caiaque e guarda-sóis",
+        "Adesivos de Quila Quina"
+      ]
     },
     {
       "n": "Escola 33",
@@ -281,7 +293,7 @@ const TX = {
         "Salva-vidas",
         "Água fria"
       ],
-      "x": "A ponta de Quila Quina e um dos lugares mais conhecidos: praia de areia com vista aberta para o lago.",
+      "x": "A ponta de Quila Quina e um dos lugares mais conhecidos: praia de areia com vista aberta para o lago, numa baía protegida do vento.",
       "v": [
         "Vendedores ambulantes",
         "Moradores da comunidade de Quila Quina percorrem a praia vendendo pão, tortas fritas, comida caseira e salada de frutas."
@@ -292,14 +304,14 @@ const TX = {
       "m": "Foz do arroio",
       "d": "550 m · 15 min",
       "c": [],
-      "x": "Praia para todos. Aqui o Arroyo Grande chega ao lago. Dá para seguir pela praia ou pelo ciprestal. Também se pratica kitesurf e windsurf."
+      "x": "Praia para todos: de La Puntilla até aqui é tudo praia. Aqui o Arroyo Grande chega ao lago. Dá para seguir pela praia ou pelo ciprestal. Também se pratica kitesurf e windsurf."
     },
     {
       "n": "Ciprestal",
       "m": "Ciprestal",
       "d": "190 m · 5 min",
       "c": [],
-      "x": "Um trecho tranquilo entre ciprestes, junto ao arroio. Ideal para caminhar devagar e ouvir a água."
+      "x": "Um trecho tranquilo entre ciprestes, árvores nativas da região, junto ao arroio. É um dos lugares mais importantes de Quila Quina. Ideal para caminhar devagar e ouvir a água."
     },
     {
       "n": "Cachoeira \"Arroyo Grande\"",
@@ -309,14 +321,14 @@ const TX = {
         "Artesanato local",
         "Entrada com contribuição"
       ],
-      "x": "Você chega às corredeiras do Arroyo Grande. A comunidade cobra uma pequena contribuição para a manutenção do lugar."
+      "x": "Você chega às corredeiras do Arroyo Grande. Até aqui também dá para chegar de carro, depois de 17 km de estrada de cascalho. A comunidade cobra uma pequena contribuição para a manutenção do lugar."
     },
     {
       "n": "Virgem e água mineral",
       "m": "Virgem e água mineral",
       "d": "730 m · 20 min",
       "c": [],
-      "x": "Um trecho só para caminhar, longe dos carros. Aqui você vai encontrar um espaço com a Virgem e uma nascente de água mineral natural, sem gás, que pode ser bebida."
+      "x": "Um trecho só para caminhar, longe dos carros. Aqui você vai encontrar um espaço com a Virgem e uma nascente de água mineral natural, sem gás, que pode ser bebida. É uma trilha simples, mas tem leves subidas e descidas."
     },
     {
       "n": "Capela e cavalgadas",
@@ -332,14 +344,20 @@ const TX = {
     {
       "n": "Pier",
       "m": "Pier",
-      "d": "Start and end · full loop 1 h 30",
-      "c": [
-        "Local crafts",
-        "Boat trips",
-        "Sweets & regional goods",
-        "Phyto-cosmetics"
-      ],
-      "x": "The loop starts and ends here. A bay sheltered from the wind. You can drive as far as La Puntilla and the bridge."
+      "d": "Starting point · full loop 1 h 30",
+      "c": [],
+      "x": "You can also do the full loop by car. Right behind you, at the pier stalls, you will find:",
+      "k": [
+        "Boat trips and fishing",
+        "Crafts",
+        "Sweets, liqueurs and pickles",
+        "Natural cosmetics",
+        "Precious stones",
+        "Dried plants and herbs",
+        "Tortas fritas (fried bread)",
+        "Kayaks and beach umbrellas",
+        "Quila Quina stickers"
+      ]
     },
     {
       "n": "School 33",
@@ -357,7 +375,7 @@ const TX = {
         "Lifeguards",
         "Cold water"
       ],
-      "x": "The tip of Quila Quina and one of its best-known spots: a sandy beach with open views of the lake.",
+      "x": "The tip of Quila Quina and one of its best-known spots: a sandy beach with open views of the lake, in a bay sheltered from the wind.",
       "v": [
         "Street vendors",
         "Neighbors from the Quila Quina community walk the beach selling bread, tortas fritas, homemade meals and fruit salad."
@@ -368,14 +386,14 @@ const TX = {
       "m": "Stream mouth",
       "d": "550 m · 15 min",
       "c": [],
-      "x": "A beach for everyone. This is where Arroyo Grande meets the lake. You can continue along the beach or through the cypress grove. Kitesurfing and windsurfing are also practiced here."
+      "x": "A beach for everyone: from La Puntilla to here it is all beach. This is where Arroyo Grande meets the lake. You can continue along the beach or through the cypress grove. Kitesurfing and windsurfing are also practiced here."
     },
     {
       "n": "Cypress grove",
       "m": "Cypress grove",
       "d": "190 m · 5 min",
       "c": [],
-      "x": "A quiet stretch among cypress trees, along the stream. Perfect for walking slowly and listening to the water."
+      "x": "A quiet stretch among cypress trees, native to the area, along the stream. It is one of the most important places in Quila Quina. Perfect for walking slowly and listening to the water."
     },
     {
       "n": "Waterfall \"Arroyo Grande\"",
@@ -385,14 +403,14 @@ const TX = {
         "Local crafts",
         "Small contribution"
       ],
-      "x": "You reach the Arroyo Grande rapids. The community charges a small contribution to maintain the place."
+      "x": "You reach the Arroyo Grande rapids. You can also get here by car, after 17 km of gravel road. The community charges a small contribution to maintain the place."
     },
     {
       "n": "Virgin & mineral water",
       "m": "Virgin & mineral water",
       "d": "730 m · 20 min",
       "c": [],
-      "x": "A walking-only stretch, away from cars. Here you will find a spot with the Virgin and a natural mineral-water spring, not carbonated, that you can drink."
+      "x": "A walking-only stretch, away from cars. Here you will find a spot with the Virgin and a natural mineral-water spring, not carbonated, that you can drink. It is an easy trail, but it has some gentle ups and downs."
     },
     {
       "n": "Chapel & horseback rides",

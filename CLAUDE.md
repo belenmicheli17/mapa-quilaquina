@@ -69,8 +69,8 @@ Todo el contenido va en español, portugués y inglés. La página elige el idio
 1. Mejorar el diseño de las cajas de abajo.
 2. A futuro: botón de flora y fauna, mapa en Figma para retocarlo, trazado exacto con GPX, contador de visitas para mostrar a anunciantes y publicidades reales en cada parada.
 
-## Rediseño en curso (mockup, todavía no aprobado)
-El mockup está en la rama `mockup-celu`, archivo `mockup/index.html` (no se publica en la página). Ya pedido y aplicado en el mockup:
+## Rediseño (ya publicado en la página)
+El diseño nuevo ya está en `index.html` y reemplaza lo que dicen las secciones Diseño y Paradas cuando no coinciden. Lo que se pidió y está aplicado:
 - Funciona como app de mapa en el celu: mapa a pantalla completa y abajo un panel fijo con la parada (sin rayita de desplegable). En compu, mapa a la izquierda y panel a la derecha.
 - Lo primero que se ve es el mapa (el QR va pegado en el cartel del mapa del muelle). Arranca con zoom en el muelle y está girado 90° a la derecha, como si llegaras por el muelle (lago abajo).
 - Sin botones + / − (zoom con los dedos) y sin leyenda de autos / a pie. Queda solo "ver todo".
