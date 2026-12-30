@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="es"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Quila Quina · mockup</title>
+<meta name="theme-color" content="#F3E9DC">
+<style>
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;background:#C9D3A8;font-family:'Trebuchet MS',sans-serif;color:#2F4A3A;-webkit-tap-highlight-color:transparent}
+#m{position:fixed;inset:0;width:100%;height:100%;display:block;touch-action:none;background:#C9D3A8}
+.top{position:fixed;top:10px;left:10px;right:10px;display:flex;justify-content:space-between;align-items:flex-start;gap:8px;pointer-events:none;z-index:5}
+.top>*{pointer-events:auto}
+.ttl{background:#F3E9DCf2;border-radius:16px;padding:7px 13px 8px;box-shadow:0 2px 8px #2F4A3A22}
+.ttl small{display:block;font-size:13px;color:#5F6F45}
+.ttl b{display:block;font-size:22px;font-weight:500;color:#B5502F;line-height:1.1}
+.ttl span{display:block;font-size:14px;color:#2F4A3A;margin-top:2px;font-weight:700}
+.lgw{position:relative}
+.lgb{display:flex;align-items:center;gap:6px;border:0;background:#F3E9DCf2;color:#2F4A3A;border-radius:16px;padding:10px 12px;font:inherit;font-size:15px;font-weight:700;box-shadow:0 2px 8px #2F4A3A22;cursor:pointer}
+.fl{width:22px;height:15px;border-radius:2px;box-shadow:0 0 0 1px #0002}
+.lgl{position:absolute;right:0;top:50px;background:#fff;border-radius:14px;box-shadow:0 4px 16px #2F4A3A33;overflow:hidden;display:none;min-width:160px}
+.lgl.open{display:block}
+.lgl button{display:flex;align-items:center;gap:10px;width:100%;border:0;background:#fff;font:inherit;font-size:16px;color:#2F4A3A;padding:13px 14px;cursor:pointer;text-align:left}
+.lgl button.on{background:#F3E9DC;font-weight:700}
+.ctl{position:fixed;right:10px;display:flex;flex-direction:column;gap:8px;z-index:4;transition:bottom .3s}
+.ctl button{width:46px;height:46px;border:0;border-radius:50%;background:#F3E9DCf2;color:#2F4A3A;font-size:22px;box-shadow:0 2px 8px #2F4A3A22;cursor:pointer}
+.ctl button.fit{font-size:18px}
+.leg{position:fixed;left:10px;z-index:4;background:#F3E9DCf2;border-radius:12px;padding:6px 10px;font-size:13.5px;display:flex;flex-direction:column;gap:3px;box-shadow:0 2px 8px #2F4A3A22;transition:bottom .3s}
+.leg i{display:inline-block;vertical-align:middle;margin-right:7px}
+.toast{position:fixed;left:50%;top:96px;transform:translateX(-50%);background:#2F4A3A;color:#F3E9DC;font-size:14.5px;border-radius:14px;padding:9px 14px;z-index:6;width:max-content;max-width:calc(100% - 40px);text-align:center;transition:opacity .6s;box-shadow:0 2px 10px #0003}
+.sheet{position:fixed;left:0;right:0;bottom:0;height:56dvh;min-height:340px;background:#fff;border-radius:24px 24px 0 0;box-shadow:0 -4px 20px #2F4A3A2e;z-index:7;display:flex;flex-direction:column;overflow:hidden}
+.body{flex:1;overflow-y:auto;padding:18px 20px 12px;touch-action:pan-y pinch-zoom;transition:transform .22s ease,opacity .22s ease}
+.hdr{display:flex;align-items:center;gap:12px}
+.n{flex:0 0 38px;height:38px;border-radius:50%;background:#B5502F;color:#fff;font-size:19px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.hdr h2{margin:0;font-size:22px;line-height:1.15}
+.ds{font-size:15px;color:#4A3A28;font-weight:600;margin-top:2px}
+.here{display:inline-block;background:#B5502F;color:#fff;font-size:13px;font-weight:700;border-radius:10px;padding:3px 9px;margin-top:4px}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:12px 0 2px}
+.wc{background:#2F7F89;color:#fff;font-size:15px;font-weight:700;border-radius:12px;padding:5px 10px}
+.ch{display:inline-flex;align-items:center;gap:5px;font-size:15px;background:#EADBC4;border-radius:12px;padding:6px 11px;color:#2F4A3A}.ch svg{width:16px;height:16px}
+.body p{font-size:16.5px;line-height:1.45;margin:12px 0}
+.vt{background:#FFF3DA;border-left:4px solid #D9953A;border-radius:8px;padding:9px 11px;font-size:16.5px;line-height:1.4;margin:0 0 12px}.vt b{display:block}
+.xt{border-top:1.5px solid #EADBC4;padding-top:12px;margin-top:4px;display:flex;gap:11px;align-items:flex-start}
+.xt .ic{flex:0 0 40px;height:40px;border-radius:50%;background:#FBE6C0;display:flex;align-items:center;justify-content:center}.xt .ic svg{width:26px;height:26px}
+.xt b{display:block;font-size:17px}.xt small{display:block;font-size:16.5px;line-height:1.4;color:#4A3A28}
+.bt{display:inline-block;font-size:15px;border-radius:16px;padding:9px 15px;text-decoration:none;color:#fff;margin:9px 8px 0 0;font-weight:700}.wa{background:#1E7F45}.ig{background:#2F4A3A}
+.off{font-size:15px;color:#5F6F45;margin:14px 0 0}
+.nav{flex:0 0 auto;display:flex;gap:10px;align-items:center;padding:10px 16px calc(12px + env(safe-area-inset-bottom));border-top:1.5px solid #F3E9DC}
+.nav .pv{flex:0 0 46px;height:46px;border-radius:50%;border:2px solid #E3D3BC;background:#fff;color:#2F4A3A;font-size:24px;cursor:pointer}
+.nav .nx{flex:0 0 auto;margin-left:auto;height:46px;padding:0 26px;border:0;border-radius:23px;background:#2F4A3A;color:#fff;font:inherit;font-size:17px;font-weight:700;cursor:pointer}
+.nav .cnt{font-size:14px;color:#5F6F45;flex:0 0 auto}
+@media(min-width:820px){
+.sheet{left:auto;top:0;width:400px;height:auto;min-height:0;border-radius:0;box-shadow:-4px 0 20px #2F4A3A22}
+.body{padding-top:22px}
+.top{right:410px}.ctl{right:410px}
+.toast{left:calc(50% - 200px)}}
+</style></head><body>
+<svg width="0" height="0" style="position:absolute"><defs>
+<symbol id="fa" viewBox="0 0 18 12"><rect width="18" height="12" fill="#74ACDF"/><rect y="4" width="18" height="4" fill="#fff"/><circle cx="9" cy="6" r="1.3" fill="#F6B40E"/></symbol>
+<symbol id="fb" viewBox="0 0 18 12"><rect width="18" height="12" fill="#009C3B"/><path d="M9 1.2 16.2 6 9 10.8 1.8 6Z" fill="#FFDF00"/><circle cx="9" cy="6" r="2.6" fill="#002776"/></symbol>
+<symbol id="fe" viewBox="0 0 18 12"><rect width="18" height="12" fill="#012169"/><path d="M0 0 18 12M18 0 0 12" stroke="#fff" stroke-width="2"/><path d="M0 0 18 12M18 0 0 12" stroke="#C8102E" stroke-width=".8"/><path d="M9 0V12M0 6H18" stroke="#fff" stroke-width="3.4"/><path d="M9 0V12M0 6H18" stroke="#C8102E" stroke-width="2"/></symbol>
+<symbol id="hs" viewBox="0 0 24 24"><path d="M7 22 7.5 17.5C8 15 10.2 13.500 10.200 11.500 8.600 12.200 6.800 12.600 5.200 12L3.600 10.600C3.200 10 3.300 9.300 3.800 8.800L8.200 4.600 8.600 2 10.800 3.800C13.600 3.200 16.600 4.400 18.400 7 20.200 9.600 20.600 14 19.800 22Z"/><path d="M13 4.500C12.500 8 13.500 11 15.500 13" fill="none" style="stroke:var(--hm,#8C5A3C)" stroke-width="1.200" stroke-linecap="round"/><circle cx="8.200" cy="8" r=".9" style="fill:var(--hm,#8C5A3C)"/></symbol>
+</defs></svg>
+<svg class="map" id="m" viewBox="40 30 400 640" preserveAspectRatio="xMidYMid meet" style="background:#C9D3A8;font-family:sans-serif">
+<defs>
+<g id="cn"><g transform="rotate(-90)"><path d="M0 0 L-9 0 L0 -26 L9 0Z" fill="#2F4A3A"/><path d="M0 -26 L9 0 L0 0Z" fill="#244033"/></g></g>
+<g id="cn2"><g transform="rotate(-90)"><path d="M0 0 L-7 0 L0 -19 L7 0Z" fill="#5E7A55"/><path d="M0 -19 L7 0 L0 0Z" fill="#4E6847"/></g></g>
+<g id="rd"><circle r="12" fill="#8A9A6B"/><circle cx="-3" cy="-3" r="7" fill="#9DAD7E"/></g>
+<g id="rd2"><circle r="8" fill="#7C8C5F"/><circle cx="-2" cy="-2" r="4" fill="#8FA070"/></g>
+<path id="wv" transform="rotate(-90)" d="M0 0 q6 -5 12 0 t12 0" fill="none" stroke="#9FC4C7" stroke-width="2.5" stroke-linecap="round"/>
+</defs>
+<g transform="matrix(0 1 -1 0 470 -10)">
+<path d="M135 100 C150 92 150 80 165 68 C190 55 230 48 280 42 C320 38 355 35 375 50 C400 75 430 105 460 135 C495 170 525 205 545 240 C560 265 570 290 580 320 C590 350 600 390 615 430" fill="none" stroke="#E9D6B4" stroke-width="22" stroke-linecap="round"/>
+<path d="M-300 -300 H1000 V800 H700 L615 430 C600 390 590 350 580 320 C570 290 560 265 545 240 C525 205 495 170 460 135 C430 105 400 75 375 50 C355 35 320 38 280 42 C230 48 190 55 165 68 C150 80 150 92 135 100 C110 108 70 116 40 126 C0 140 -80 160 -300 175Z" fill="#6FA3A8"/>
+<use href="#wv" x="70" y="60"/><use href="#wv" x="470" y="70"/><use href="#wv" x="520" y="160"/><use href="#wv" x="620" y="230"/><use href="#wv" x="640" y="360"/><use href="#wv" x="400" y="40"/><use href="#wv" x="600" y="60"/>
+<path d="M148 92 C128 160 135 225 175 268 S200 325 160 430 S140 520 150 620" fill="none" stroke="#9FC4C7" stroke-width="13" stroke-linecap="round"/>
+<path d="M148 92 C128 160 135 225 175 268 S200 325 160 430 S140 520 150 620" fill="none" stroke="#6FA3A8" stroke-width="8" stroke-linecap="round"/>
+<path d="M176 302 q4 -3 8 0 M178 312 q4 -3 8 0 M176 322 q4 -3 8 0" stroke="#fff" stroke-width="2" fill="none" stroke-linecap="round"/>
+<g fill="none" stroke="#F6F0E4" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"><path d="M-200 300 L50 262 C100 250 150 232 195 225 S330 210 400 207 S500 204 530 203"/><path d="M415 127 C400 160 390 185 385 207"/><path d="M545 282 C500 292 470 305 450 312 S370 345 335 350 S270 330 250 322 S215 300 205 290"/>
+<path d="M538 288 L516 238 L486 202 L452 172 L424 142 L392 104 L372 74 L352 68 C300 68 262 90 232 118 C208 142 198 180 193 226"/></g>
+<rect x="138" y="232" width="24" height="9" rx="2" fill="#8C5A3C" transform="rotate(-14 150 236)"/>
+<g><use href="#cn" x="185" y="128"/><use href="#cn2" x="196" y="148"/><use href="#cn" x="182" y="168"/><use href="#cn" x="178" y="196"/><use href="#cn2" x="178" y="214"/><use href="#cn" x="176" y="240"/><use href="#cn2" x="120" y="150"/><use href="#cn" x="110" y="200"/><use href="#cn2" x="105" y="290"/><use href="#cn" x="80" y="320"/><use href="#cn" x="100" y="375"/><use href="#cn2" x="125" y="410"/></g>
+<g><use href="#rd" x="300" y="120"/><use href="#rd2" x="318" y="135"/><use href="#rd" x="270" y="160"/><use href="#rd" x="290" y="260"/><use href="#rd2" x="312" y="272"/><use href="#rd" x="450" y="245"/><use href="#rd2" x="470" y="258"/><use href="#rd" x="400" y="290"/><use href="#rd2" x="490" y="350"/><use href="#rd" x="510" y="360"/><use href="#rd2" x="250" y="410"/><use href="#rd" x="350" y="412"/><use href="#rd2" x="440" y="170"/><use href="#rd" x="240" y="105"/><use href="#cn" x="470" y="215"/><use href="#cn2" x="350" y="250"/><use href="#cn" x="540" y="320"/></g>
+<g transform="translate(560 266) rotate(-8)"><rect x="0" y="-5" width="52" height="10" rx="2" fill="#A9744F"/><g stroke="#6B4630" stroke-width="2"><path d="M10 -5 v10 M22 -5 v10 M34 -5 v10 M46 -5 v10"/></g><circle cx="50" cy="8" r="2.5" fill="#6B4630"/><circle cx="50" cy="-8" r="2.5" fill="#6B4630"/></g>
+<g transform="translate(628 292) rotate(-90)"><path d="M-18 0 L18 0 L12 8 L-12 8Z" fill="#F3E9DC"/><path d="M-18 0 L18 0" stroke="#B5502F" stroke-width="3"/><rect x="-6" y="-7" width="10" height="7" fill="#D9953A"/><use href="#wv" x="-24" y="16"/></g>
+<g transform="translate(553 352) rotate(-90)"><rect x="-8" y="-10" width="16" height="12" fill="#F3E9DC" stroke="#8C5A3C" stroke-width="1.5"/><path d="M-11 -10 L0 -20 L11 -10Z" fill="#B5502F"/><path d="M0 -28 v8 M-3 -25 h6" stroke="#8C5A3C" stroke-width="1.8"/></g>
+<g transform="translate(522 420) rotate(-90)"><path d="M-9 0 v-9 a9 9 0 0 1 18 0 v9Z" fill="#A69E8A"/><path d="M-4 0 v-7 a4 4 0 0 1 8 0 v7Z" fill="#6FA3A8"/></g>
+<path id="tr" d="M552 272 L520 215 L480 175 L440 150 L405 115 L362 52 L300 50 L240 68 L185 88 L168 100 L155 160 L156 180 L158 200 L178 245 L205 290 L225 325 L245 360 L285 378 L330 385 L400 392 L450 398 L490 401 L540 396 L560 378 L577 338 L570 310 L552 272" fill="none" stroke="#7A4A33" stroke-opacity=".5" stroke-width="6" stroke-dasharray="1 10" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="330" y="345" width="11" height="11" fill="#2F4A3A" stroke="#fff" stroke-width="2" transform="rotate(45 335 350)"/>
+<rect x="345" y="152" width="11" height="11" fill="#2F4A3A" stroke="#fff" stroke-width="2" transform="rotate(45 350 157)"/>
+<g fill="#8C5A3C" stroke="#fff" stroke-width="2.5"><circle cx="508" cy="244" r="12"/><circle cx="528" cy="362" r="12"/></g>
+<g fill="#fff"><g transform="rotate(-90 508 244)"><use href="#hs" x="499" y="235" width="18" height="18"/></g><g transform="rotate(-90 528 362)"><use href="#hs" x="519" y="353" width="18" height="18"/></g></g>
+</g>
+<path id="dn" fill="none" stroke="#B5502F" stroke-width="6" stroke-dasharray="1 10" stroke-linecap="round" stroke-linejoin="round"/>
+<g font-size="15" fill="#2F4A3A" stroke="#F3E9DC" stroke-width="4.5" paint-order="stroke" stroke-linejoin="round"><text id="lb-secc" x="302" y="345" text-anchor="end"></text><text id="lb-cobro" x="120" y="308" text-anchor="middle"></text></g>
+<text id="lb-lake" x="300" y="600" text-anchor="middle" font-size="24" font-style="italic" fill="#F3E9DC"></text>
+<g id="st"></g>
+<g id="pin"><path d="M0 0 C-6 -9 -12 -15 -12 -22 a12 12 0 1 1 24 0 c0 7 -6 13 -12 22Z" fill="#B5502F" stroke="#fff" stroke-width="2.5"/><circle cy="-22" r="4.5" fill="#fff"/><g id="aca"><rect id="aca-bg" x="-44" y="-64" width="88" height="28" rx="14" fill="#2F4A3A"/><text id="t-aca" y="-44.5" text-anchor="middle" font-size="16" font-weight="700" fill="#F3E9DC"></text></g></g>
+</svg>
+<div class="top">
+<div class="ttl"><small id="t-w"></small><b>Quila Quina</b><span id="t-dur"></span></div>
+<div class="lgw"><button class="lgb" id="lgb"></button>
+<div class="lgl" id="lgl">
+<button data-l="es"><svg class="fl"><use href="#fa"/></svg>Español</button>
+<button data-l="pt"><svg class="fl"><use href="#fb"/></svg>Português</button>
+<button data-l="en"><svg class="fl"><use href="#fe"/></svg>English</button></div></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<div class="ctl" id="ctl"><button class="fit" id="fit" aria-label="Ver todo">⤢</button></div>
+<section class="sheet" id="sheet"><div class="body" id="body"></div>
+<div class="nav"><button class="pv" id="pv" aria-label="Anterior">‹</button><button class="nx" id="nx"></button></div></section>
+<script>
+const UI={
+  "es": {
+    "w": "Bienvenidos a",
+    "off": "Esta guía queda guardada en tu celular y funciona sin señal.",
+    "dur": "3,3 km · 1 h 30",
+    "fit": "⤢ ver todo",
+    "next": "Seguir ›",
+    "back": "Volver al muelle ↻",
+    "here": "Estás acá",
+    "wc": "Baños públicos",
+    "act": "Actividades en el muelle",
+    "lcar": "Camino para autos",
+    "lfoot": "A pie",
+    "lake": "Lago Lácar",
+    "secc": "Seccional",
+    "cobro": "Cobro de acceso",
+    "cab": "Cabalgatas"
+  },
+  "pt": {
+    "w": "Bem-vindos a",
+    "off": "Este guia fica salvo no seu celular e funciona sem sinal.",
+    "dur": "3,3 km · 1 h 30",
+    "fit": "⤢ ver tudo",
+    "next": "Seguir ›",
+    "back": "Voltar ao cais ↻",
+    "here": "Você está aqui",
+    "wc": "Banheiros públicos",
+    "act": "Atividades no cais",
+    "lcar": "Caminho para carros",
+    "lfoot": "A pé",
+    "lake": "Lago Lácar",
+    "secc": "Posto guarda-parque",
+    "cobro": "Cobrança de acesso",
+    "cab": "Cavalgadas"
+  },
+  "en": {
+    "w": "Welcome to",
+    "off": "This guide stays saved on your phone and works without signal.",
+    "dur": "3.3 km · 1 h 30",
+    "fit": "⤢ see all",
+    "next": "Next ›",
+    "back": "Back to the pier ↻",
+    "here": "You are here",
+    "wc": "Public restrooms",
+    "act": "Things to do at the pier",
+    "lcar": "Road for cars",
+    "lfoot": "On foot",
+    "lake": "Lake Lácar",
+    "secc": "Ranger station",
+    "cobro": "Entrance fee",
+    "cab": "Horseback rides"
+  }
+};
+const AC={
+  "es": [
+    "Paseos y salidas de pesca en lancha",
+    "Dulces, licores y escabeches regionales",
+    "Cosmética natural",
+    "Piedras preciosas",
+    "Plantas y hierbas secas",
+    "Tortas fritas",
+    "Kayak y sombrillas"
+  ],
+  "pt": [
+    "Passeios e saídas de pesca de lancha",
+    "Doces, licores e conservas regionais",
+    "Cosméticos naturais",
+    "Pedras preciosas",
+    "Plantas e ervas secas",
+    "Tortas fritas",
+    "Caiaque e guarda-sóis"
+  ],
+  "en": [
+    "Boat rides and fishing trips",
+    "Regional sweets, liqueurs and pickles",
+    "Natural cosmetics",
+    "Precious stones",
+    "Dried plants and herbs",
+    "Tortas fritas (fried bread)",
+    "Kayaks and beach umbrellas"
+  ]
+};
+const SG={
+  "es": {
+    "fuego": [
+      "No hagas fuego",
+      "Es una zona muy seca y hay mucho riesgo de incendio. Si hacés fuego en un lugar no permitido, Parques Nacionales te puede multar."
+    ],
+    "basura": [
+      "Llevate tu basura",
+      "En Quila Quina no hay recolección de residuos. Por favor, llevala a San Martín de los Andes."
+    ],
+    "fauna": [
+      "No alimentes a la fauna",
+      "Cuidemos a los animales del lugar."
+    ]
+  },
+  "pt": {
+    "fuego": [
+      "Não faça fogo",
+      "É uma zona muito seca e há risco de incêndio. Se fizer fogo em um local não permitido, o Parque Nacional pode multar você."
+    ],
+    "basura": [
+      "Leve seu lixo",
+      "Em Quila Quina não há coleta de lixo. Leve-o para San Martín de los Andes."
+    ],
+    "fauna": [
+      "Não alimente a fauna",
+      "Cuidemos dos animais do lugar."
+    ]
+  },
+  "en": {
+    "fuego": [
+      "No fires",
+      "This area is very dry and there is a high risk of wildfire. Lighting a fire where it is not allowed can get you fined by the National Parks."
+    ],
+    "basura": [
+      "Take your trash with you",
+      "There is no garbage collection in Quila Quina. Please take it to San Martín de los Andes."
+    ],
+    "fauna": [
+      "Do not feed wildlife",
+      "Let us take care of the local animals."
+    ]
+  }
+};
+const AD={
+  "es": {
+    "bahia": [
+      "Paseos en lancha por la bahía",
+      "Salidas: consultar en el primer puesto del muelle."
+    ],
+    "lago": [
+      "Salidas en lancha por el Lácar",
+      "Volvé al muelle y salí al lago."
+    ],
+    "msg": "Hola! Vi la guía de Quila Quina y quiero consultar por paseos en lancha."
+  },
+  "pt": {
+    "bahia": [
+      "Passeios de lancha pela baía",
+      "Saídas: consulte na primeira barraca do cais."
+    ],
+    "lago": [
+      "Saídas de lancha pelo Lácar",
+      "Volte ao cais e saia pelo lago."
+    ],
+    "msg": "Olá! Vi o guia de Quila Quina e quero consultar sobre passeios de lancha."
+  },
+  "en": {
+    "bahia": [
+      "Boat trips around the bay",
+      "Departures: ask at the first stall on the pier."
+    ],
+    "lago": [
+      "Boat trips on Lake Lácar",
+      "Head back to the pier and set out on the lake."
+    ],
+    "msg": "Hi! I saw the Quila Quina guide and would like to ask about boat trips."
+  }
+};
+const TX={
+  "es": [
+    {
+      "n": "Muelle",
+      "m": "Muelle",
+      "d": "Inicio del recorrido · vuelta completa 1 h 30",
+      "c": [],
+      "x": "En auto se puede hacer la vuelta completa. Atrás tuyo, en los puestos del muelle, vas a encontrar:",
+      "k": [
+        "Salidas en lancha y pesca",
+        "Artesanías",
+        "Dulces, licores y escabeches",
+        "Cosmética natural",
+        "Piedras preciosas",
+        "Plantas y hierbas secas",
+        "Tortas fritas",
+        "Kayak y sombrillas",
+        "Stickers de Quila Quina"
+      ]
+    },
+    {
+      "n": "Escuela 33",
+      "m": "Escuela 33",
+      "d": "600 m · 15 min",
+      "c": [],
+      "x": "Escuela rural de la comunidad de Quila Quina."
+    },
+    {
+      "n": "La Puntilla",
+      "m": "La Puntilla",
+      "d": "250 m · 7 min",
+      "c": [
+        "Sombra de árboles",
+        "Salvavidas",
+        "Agua fría"
+      ],
+      "x": "La punta de Quila Quina y uno de sus lugares más conocidos: playa de arena con vista abierta al lago, en una bahía reparada del viento.",
+      "v": [
+        "Venta ambulante",
+        "Vecinos de la comunidad de Quila Quina recorren la playa con pan, tortas fritas, comidas caseras y ensalada de frutas."
+      ]
+    },
+    {
+      "n": "Desembocadura",
+      "m": "Desembocadura",
+      "d": "550 m · 15 min",
+      "c": [],
+      "x": "Playa para todos: desde La Puntilla hasta acá es todo playa. Acá el Arroyo Grande llega al lago. Podés seguir por la playa o por el cipresal. También se practica kitesurf y windsurf."
+    },
+    {
+      "n": "Cipresal",
+      "m": "Cipresal",
+      "d": "190 m · 5 min",
+      "c": [],
+      "x": "Un tramo tranquilo entre cipreses, árboles nativos de la zona, junto al arroyo. Es uno de los lugares más importantes de Quila Quina. Ideal para caminar despacio y escuchar el agua."
+    },
+    {
+      "n": "Cascada \"Arroyo Grande\"",
+      "m": "Cascada \"Arroyo Grande\"",
+      "d": "500 m · 14 min",
+      "c": [
+        "Artesanías locales",
+        "Ingreso con aporte"
+      ],
+      "x": "Llegás al rápido del Arroyo Grande. Hasta acá también se puede llegar en auto, después de 17 km de camino de ripio. La comunidad cobra un pequeño aporte para el mantenimiento del lugar."
+    },
+    {
+      "n": "Virgen y agua mineral",
+      "m": "Virgen y agua mineral",
+      "d": "730 m · 20 min",
+      "c": [],
+      "x": "Un tramo solo para caminar, lejos de los autos. Acá vas a encontrar un espacio con la Virgen y una vertiente de agua mineral natural, sin gas, que se puede tomar. Es un sendero simple, pero tiene leves subidas y bajadas."
+    },
+    {
+      "n": "Capilla y cabalgatas",
+      "m": "Capilla y|cabalgatas",
+      "d": "320 m · 9 min",
+      "c": [
+        "H:Cabalgatas con guías locales"
+      ],
+      "x": "Una capilla pequeña, para ver por fuera. Hay dos salidas de cabalgatas con guías locales de Quila Quina: una al lado de la capilla y otra al final de los puestos de artesanos, camino a La Puntilla. Desde acá, el muelle queda a 150 m (4 min)."
+    }
+  ],
+  "pt": [
+    {
+      "n": "Cais",
+      "m": "Cais",
+      "d": "Início do circuito · volta completa 1 h 30",
+      "c": [],
+      "x": "De carro dá para fazer a volta completa. Atrás de você, nas barracas do cais, você vai encontrar:",
+      "k": [
+        "Passeios de lancha e pesca",
+        "Artesanato",
+        "Doces, licores e conservas",
+        "Cosméticos naturais",
+        "Pedras preciosas",
+        "Plantas e ervas secas",
+        "Tortas fritas",
+        "Caiaque e guarda-sóis",
+        "Adesivos de Quila Quina"
+      ]
+    },
+    {
+      "n": "Escola 33",
+      "m": "Escola 33",
+      "d": "600 m · 15 min",
+      "c": [],
+      "x": "Escola rural da comunidade de Quila Quina."
+    },
+    {
+      "n": "La Puntilla",
+      "m": "La Puntilla",
+      "d": "250 m · 7 min",
+      "c": [
+        "Sombra de árvores",
+        "Salva-vidas",
+        "Água fria"
+      ],
+      "x": "A ponta de Quila Quina e um dos lugares mais conhecidos: praia de areia com vista aberta para o lago, numa baía protegida do vento.",
+      "v": [
+        "Vendedores ambulantes",
+        "Moradores da comunidade de Quila Quina percorrem a praia vendendo pão, tortas fritas, comida caseira e salada de frutas."
+      ]
+    },
+    {
+      "n": "Foz do arroio",
+      "m": "Foz do arroio",
+      "d": "550 m · 15 min",
+      "c": [],
+      "x": "Praia para todos: de La Puntilla até aqui é tudo praia. Aqui o Arroyo Grande chega ao lago. Dá para seguir pela praia ou pelo ciprestal. Também se pratica kitesurf e windsurf."
+    },
+    {
+      "n": "Ciprestal",
+      "m": "Ciprestal",
+      "d": "190 m · 5 min",
+      "c": [],
+      "x": "Um trecho tranquilo entre ciprestes, árvores nativas da região, junto ao arroio. É um dos lugares mais importantes de Quila Quina. Ideal para caminhar devagar e ouvir a água."
+    },
+    {
+      "n": "Cachoeira \"Arroyo Grande\"",
+      "m": "Cachoeira \"Arroyo Grande\"",
+      "d": "500 m · 14 min",
+      "c": [
+        "Artesanato local",
+        "Entrada com contribuição"
+      ],
+      "x": "Você chega às corredeiras do Arroyo Grande. Até aqui também dá para chegar de carro, depois de 17 km de estrada de cascalho. A comunidade cobra uma pequena contribuição para a manutenção do lugar."
+    },
+    {
+      "n": "Virgem e água mineral",
+      "m": "Virgem e água mineral",
+      "d": "730 m · 20 min",
+      "c": [],
+      "x": "Um trecho só para caminhar, longe dos carros. Aqui você vai encontrar um espaço com a Virgem e uma nascente de água mineral natural, sem gás, que pode ser bebida. É uma trilha simples, mas tem leves subidas e descidas."
+    },
+    {
+      "n": "Capela e cavalgadas",
+      "m": "Capela e|cavalgadas",
+      "d": "320 m · 9 min",
+      "c": [
+        "H:Cavalgadas com guias locais"
+      ],
+      "x": "Uma capela pequena, para ver por fora. Há duas saídas de cavalgada com guias locais de Quila Quina: uma ao lado da capela e outra no fim das barracas de artesanato, a caminho de La Puntilla. Daqui, o cais fica a 150 m (4 min)."
+    }
+  ],
+  "en": [
+    {
+      "n": "Pier",
+      "m": "Pier",
+      "d": "Starting point · full loop 1 h 30",
+      "c": [],
+      "x": "You can also do the full loop by car. Right behind you, at the pier stalls, you will find:",
+      "k": [
+        "Boat trips and fishing",
+        "Crafts",
+        "Sweets, liqueurs and pickles",
+        "Natural cosmetics",
+        "Precious stones",
+        "Dried plants and herbs",
+        "Tortas fritas (fried bread)",
+        "Kayaks and beach umbrellas",
+        "Quila Quina stickers"
+      ]
+    },
+    {
+      "n": "School 33",
+      "m": "School 33",
+      "d": "600 m · 15 min",
+      "c": [],
+      "x": "Rural school of the Quila Quina community."
+    },
+    {
+      "n": "La Puntilla",
+      "m": "La Puntilla",
+      "d": "250 m · 7 min",
+      "c": [
+        "Tree shade",
+        "Lifeguards",
+        "Cold water"
+      ],
+      "x": "The tip of Quila Quina and one of its best-known spots: a sandy beach with open views of the lake, in a bay sheltered from the wind.",
+      "v": [
+        "Street vendors",
+        "Neighbors from the Quila Quina community walk the beach selling bread, tortas fritas, homemade meals and fruit salad."
+      ]
+    },
+    {
+      "n": "Stream mouth",
+      "m": "Stream mouth",
+      "d": "550 m · 15 min",
+      "c": [],
+      "x": "A beach for everyone: from La Puntilla to here it is all beach. This is where Arroyo Grande meets the lake. You can continue along the beach or through the cypress grove. Kitesurfing and windsurfing are also practiced here."
+    },
+    {
+      "n": "Cypress grove",
+      "m": "Cypress grove",
+      "d": "190 m · 5 min",
+      "c": [],
+      "x": "A quiet stretch among cypress trees, native to the area, along the stream. It is one of the most important places in Quila Quina. Perfect for walking slowly and listening to the water."
+    },
+    {
+      "n": "Waterfall \"Arroyo Grande\"",
+      "m": "Waterfall \"Arroyo Grande\"",
+      "d": "500 m · 14 min",
+      "c": [
+        "Local crafts",
+        "Small contribution"
+      ],
+      "x": "You reach the Arroyo Grande rapids. You can also get here by car, after 17 km of gravel road. The community charges a small contribution to maintain the place."
+    },
+    {
+      "n": "Virgin & mineral water",
+      "m": "Virgin & mineral water",
+      "d": "730 m · 20 min",
+      "c": [],
+      "x": "A walking-only stretch, away from cars. Here you will find a spot with the Virgin and a natural mineral-water spring, not carbonated, that you can drink. It is an easy trail, but it has some gentle ups and downs."
+    },
+    {
+      "n": "Chapel & horseback rides",
+      "m": "Chapel &|horseback rides",
+      "d": "320 m · 9 min",
+      "c": [
+        "H:Horseback rides with local guides"
+      ],
+      "x": "A small chapel, to see from the outside. There are two horseback-ride departures with local Quila Quina guides: one next to the chapel and one at the end of the craft stalls, on the way to La Puntilla. From here, the pier is 150 m (4 min) away."
+    }
+  ]
+};
+
+</script>
+<script>
+const WA_NUM='5492944539837',IG='https://www.instagram.com/pesca.lacar/',ACC='#B5502F',BASE='#2F4A3A';
+const R=(x,y)=>({x:470-y,y:x-10});/* giro del mapa */
+const STOPS=[{p:[552,272],ad:'',wc:1},{p:[415,127],ad:'basura'},{p:[360,52],ad:'bahia',wc:1},{p:[168,100],ad:'fuego'},{p:[163,212],ad:'fauna'},{p:[205,290],ad:'fuego',wc:1},{p:[490,401],ad:'fauna'},{p:[577,338],ad:'lago'}];
+/* MOCKUP */
+const NEW={};
+const HORSE='<svg viewBox="0 0 24 24" fill="#8C5A3C" style="--hm:#EADBC4"><use href="#hs"/></svg>';
+const ICON={
+fuego:'<svg viewBox="0 0 24 24" fill="none" stroke="#3A2A12" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3c0 4-5 6-5 10.5a5 5 0 0 0 10 0C17 10 14.500 9 14.500 6 13.500 7 12 5.500 12 3Z" fill="#E88A2E"/><path d="M4 4 20 20" stroke="#B5502F" stroke-width="2.4" stroke-linecap="round"/></svg>',
+basura:'<svg viewBox="0 0 24 24" fill="none" stroke="#3A2A12" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M6 8h12l-1 12H7Z" fill="#8A9A6B"/><path d="M4 6h16M9 6V4h6v2M10 11v6M14 11v6"/></svg>',
+fauna:'<svg viewBox="0 0 24 24" fill="#8C5A3C"><ellipse cx="12" cy="16" rx="5" ry="4"/><circle cx="6" cy="11" r="2"/><circle cx="10" cy="7" r="2"/><circle cx="14.500" cy="7" r="2"/><circle cx="18.500" cy="11" r="2"/><path d="M4 4 20 20" stroke="#B5502F" stroke-width="2.400" stroke-linecap="round"/></svg>'};
+const QR=true; /* mockup: como si vinieran del QR */
+let lang='es';try{lang=localStorage.getItem('qq-lang')||'';}catch(e){}
+if(!UI[lang]){const n=(navigator.language||'es').slice(0,2);lang=UI[n]?n:'es';}
+const N=STOPS.length,ns='http://www.w3.org/2000/svg',svg=document.getElementById('m'),$=id=>document.getElementById(id);
+const tr=$('tr'),L=tr.getTotalLength(),dn=$('dn'),pin=$('pin');
+const PL=l=>{const q=tr.getPointAtLength(l);return R(q.x,q.y);};const PT=[];for(let l=0;l<=L;l+=3)PT.push(PL(l));
+STOPS.forEach(s=>{const q=R(s.p[0],s.p[1]);s.p=[q.x,q.y];});
+STOPS.forEach(s=>{let b=0,bd=1e9;PT.forEach((q,k)=>{const dd=(q.x-s.p[0])**2+(q.y-s.p[1])**2;if(dd<bd){bd=dd;b=k*3;}});s.l=b;});STOPS[0].l=0;
+const st=$('st'),CIR=[];
+STOPS.forEach((s,i)=>{const g=document.createElementNS(ns,'g');g.style.cursor='pointer';g.innerHTML=`<circle cx="${s.p[0]}" cy="${s.p[1]}" r="16" fill="${BASE}" stroke="#fff" stroke-width="3"/><text x="${s.p[0]}" y="${s.p[1]+5.5}" text-anchor="middle" fill="#fff" font-size="16" font-weight="700">${i+1}</text>`;g.onclick=()=>go(i,i>idx?1:-1);st.appendChild(g);CIR.push(g.firstChild);});
+function setLen(l){const n=Math.floor(l/3);let d='M'+PT[0].x+' '+PT[0].y;for(let k=1;k<=n&&k<PT.length;k++)d+=' L'+PT[k].x.toFixed(1)+' '+PT[k].y.toFixed(1);const e=PL(Math.min(l,L));d+=' L'+e.x.toFixed(1)+' '+e.y.toFixed(1);dn.setAttribute('d',l>0?d:'');pin.setAttribute('transform',`translate(${e.x.toFixed(1)},${(e.y-14).toFixed(1)})`);}
+/* parte del mapa que se ve: arriba del panel (celu) o a la izquierda (compu) */
+const sheet=$('sheet'),PC=()=>matchMedia('(min-width:820px)').matches;
+function area(){const W=innerWidth,H=innerHeight;return PC()?{x:0,y:90,w:W-400,h:H-110}:{x:0,y:96,w:W,h:H-sheet.offsetHeight-96-10};}
+function fitBox(R){const W=innerWidth,H=innerHeight,a=area(),k=Math.min(a.w/R[2],a.h/R[3]),cx=R[0]+R[2]/2,cy=R[1]+R[3]/2;
+return[cx-(a.x+a.w/2)/k,cy-(a.y+a.h/2)/k,W/k,H/k];}
+const FULLR=[50,40,380,620];
+function boxFor(i){const p=STOPS[i].p;return fitBox([p[0]-150,p[1]-120,300,240]);}
+let vb=fitBox(FULLR),cur=0,raf,idx=0;
+const setVBraw=v=>{vb=v;svg.setAttribute('viewBox',v.map(x=>x.toFixed(1)).join(' '));};
+function anim(toL,toB,wrap,D=900){cancelAnimationFrame(raf);const fL=cur,fB=vb.slice(),t0=performance.now();
+function step(n){const k=Math.min(1,(n-t0)/D),e=-(Math.cos(Math.PI*k)-1)/2;cur=fL+(toL-fL)*e;setVBraw(fB.map((v,j)=>v+(toB[j]-v)*e));setLen(cur);
+if(k<1)raf=requestAnimationFrame(step);else if(wrap){cur=0;setLen(0);}}raf=requestAnimationFrame(step);}
+function setVB(v){const W=Math.min(1600,Math.max(120,v[2])),H=W*v[3]/v[2],cx=Math.min(680,Math.max(40,v[0]+v[2]/2)),cy=Math.min(430,Math.max(30,v[1]+v[3]/2));setVBraw([cx-W/2,cy-H/2,W,H]);}
+function zoomAt(f,px,py){cancelAnimationFrame(raf);const ux=vb[0]+px/innerWidth*vb[2],uy=vb[1]+py/innerHeight*vb[3];setVB([ux-(ux-vb[0])*f,uy-(uy-vb[1])*f,vb[2]*f,vb[3]*f]);setLen(cur);}
+const waURL=()=>`https://wa.me/${WA_NUM}?text=${encodeURIComponent(AD[lang].msg)}`;
+function extra(s){
+if(SG[lang][s.ad]){const g=SG[lang][s.ad];return `<div class="xt"><span class="ic">${ICON[s.ad]}</span><div><b>${g[0]}</b><small>${g[1]}</small></div></div>`;}
+if(AD[lang][s.ad]){const a=AD[lang][s.ad];return `<div class="xt"><div><b>${a[0]}</b><small>${a[1]}</small><a class="bt wa" href="${waURL()}" target="_blank" rel="noopener">WhatsApp</a><a class="bt ig" href="${IG}" target="_blank" rel="noopener">Instagram</a></div></div>`;}
+if(NEW[s.ad])return `<div class="xt"><div><b>${NEW[s.ad][0]}</b><small>${NEW[s.ad][1]}</small></div></div>`;return '';}
+function render(){const i=idx,s=STOPS[i],t=TX[lang][i],u=UI[lang];
+const kk=(t.k||[]).map(x=>`<span class="ch">${x}</span>`).join('');
+const tags=(s.wc?`<span class="wc">${u.wc}</span>`:'')+t.c.map(x=>x.startsWith('H:')?`<span class="ch">${HORSE}${x.slice(2)}</span>`:`<span class="ch">${x}</span>`).join('');
+$('body').innerHTML=`<div class="hdr"><span class="n">${i+1}</span><div><h2>${t.n}</h2><div class="ds">${t.d}</div></div></div>${tags?`<div class="tags">${tags}</div>`:''}<p>${t.x}</p>${kk?`<div class="tags" style="margin-top:-2px">${kk}</div>`:''}${t.v?`<div class="vt"><b>${t.v[0]}</b>${t.v[1]}</div>`:''}${extra(s)}${i==0?`<p class="off">✓ ${u.off}</p>`:''}`;
+$('body').scrollTop=0;$('nx').textContent=(i==N-1?u.back:u.next);$('pv').style.visibility=i==0?'hidden':'';
+CIR.forEach((c,j)=>c.setAttribute('fill',j==i?ACC:BASE));}
+function go(i,dir){const prev=idx;idx=((i%N)+N)%N;const wrap=dir>0&&idx==0&&prev==N-1;const b=$('body');
+b.style.transform=`translateX(${dir>0?-40:40}px)`;b.style.opacity=0;
+setTimeout(()=>{render();b.style.transition='none';b.style.transform=`translateX(${dir>0?40:-40}px)`;requestAnimationFrame(()=>{b.style.transition='';b.style.transform='';b.style.opacity=1;});},200);
+anim(wrap?L:STOPS[idx].l,boxFor(idx),wrap,dir>0?2200:900);label();}
+function label(){const t=TX[lang][idx],u=UI[lang],e=$('t-aca');e.textContent=idx==0&&QR?`${u.here} · ${t.m.replace('|',' ')}`:t.m.replace('|',' ');
+const w=e.getComputedTextLength()+26,r=$('aca-bg');r.setAttribute('x',-w/2);r.setAttribute('width',w);}
+$('nx').onclick=()=>go(idx+1,1);$('pv').onclick=()=>go(idx-1,-1);
+{let d=null;const b=$('body');
+b.addEventListener('pointerdown',e=>{if(e.target.closest('a'))return;d={x:e.clientX,y:e.clientY};});
+b.addEventListener('pointerup',e=>{if(!d)return;const dx=e.clientX-d.x,dy=e.clientY-d.y;d=null;if(Math.abs(dx)>60&&Math.abs(dx)>Math.abs(dy)*1.5)go(idx+(dx<0?1:-1),dx<0?1:-1);});
+b.addEventListener('pointercancel',()=>d=null);}
+const ptrs=new Map();let pd=0,moved=false;
+svg.addEventListener('pointerdown',e=>{ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});moved=false;if(ptrs.size==2){const[a,b]=[...ptrs.values()];pd=Math.hypot(a.x-b.x,a.y-b.y);}});
+svg.addEventListener('pointermove',e=>{if(!ptrs.has(e.pointerId))return;const p=ptrs.get(e.pointerId);
+if(ptrs.size==1){const dx=e.clientX-p.x,dy=e.clientY-p.y;if(!moved&&Math.hypot(dx,dy)<6)return;if(!moved){moved=true;svg.setPointerCapture(e.pointerId);cancelAnimationFrame(raf);}
+const k=vb[2]/innerWidth;setVB([vb[0]-dx*k,vb[1]-dy*k,vb[2],vb[3]]);}
+ptrs.set(e.pointerId,{x:e.clientX,y:e.clientY});
+if(ptrs.size==2){moved=true;const[a,b]=[...ptrs.values()],d=Math.hypot(a.x-b.x,a.y-b.y);if(pd)zoomAt(pd/d,(a.x+b.x)/2,(a.y+b.y)/2);pd=d;}});
+const up=e=>{ptrs.delete(e.pointerId);pd=0;};svg.addEventListener('pointerup',up);svg.addEventListener('pointercancel',up);
+svg.addEventListener('click',e=>{if(moved){e.stopPropagation();moved=false;}},true);
+svg.addEventListener('wheel',e=>{e.preventDefault();zoomAt(e.deltaY>0?1.15:1/1.15,e.clientX,e.clientY);},{passive:false});
+$('fit').onclick=()=>anim(cur,fitBox(FULLR),false);
+function place(){const s=PC()?20:sheet.offsetHeight+12;$('ctl').style.bottom=s+'px';}
+const FL={es:'fa',pt:'fb',en:'fe'};
+$('lgb').onclick=e=>{e.stopPropagation();$('lgl').classList.toggle('open');};
+document.addEventListener('click',()=>$('lgl').classList.remove('open'));
+document.querySelectorAll('#lgl button').forEach(b=>b.onclick=()=>{lang=b.dataset.l;try{localStorage.setItem('qq-lang',lang);}catch(e){}applyLang();});
+function applyLang(){const u=UI[lang];document.documentElement.lang=lang;
+$('lgb').innerHTML=`<svg class="fl"><use href="#${FL[lang]}"/></svg>${lang.toUpperCase()} ▾`;
+document.querySelectorAll('#lgl button').forEach(b=>b.classList.toggle('on',b.dataset.l==lang));
+$('t-w').textContent=u.w;$('t-dur').textContent=u.dur;
+$('lb-lake').textContent=u.lake;$('lb-secc').textContent=u.secc;$('lb-cobro').textContent=u.cobro;$('toast').textContent='✓ '+u.off;render();label();}
+applyLang();place();setVBraw(boxFor(0));setLen(0);
+setTimeout(()=>{$('toast').style.opacity=0;},4500);
+addEventListener('resize',()=>{place();setVBraw(boxFor(idx));});
+</script></body></html>
