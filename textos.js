@@ -255,7 +255,7 @@ const TX = {
       "c": [
         "H:Cabalgatas con guías locales"
       ],
-      "x": "Una capilla pequeña, para ver por fuera. Hay dos salidas de cabalgatas con guías locales de Quila Quina: una al lado de la capilla y otra al final de los puestos de artesanos, camino a La Puntilla. Desde acá, el muelle queda a 150 m (4 min)."
+      "x": "Una capilla pequeña, siempre cerrada, para ver por fuera. Hay dos salidas de cabalgatas con guías locales de Quila Quina: una al lado de la capilla y otra al final de los puestos de artesanos, camino a La Puntilla. Desde acá, el muelle queda a 150 m (4 min)."
     }
   ],
   "pt": [
@@ -337,7 +337,7 @@ const TX = {
       "c": [
         "H:Cavalgadas com guias locais"
       ],
-      "x": "Uma capela pequena, para ver por fora. Há duas saídas de cavalgada com guias locais de Quila Quina: uma ao lado da capela e outra no fim das barracas de artesanato, a caminho de La Puntilla. Daqui, o cais fica a 150 m (4 min)."
+      "x": "Uma capela pequena, sempre fechada, para ver por fora. Há duas saídas de cavalgada com guias locais de Quila Quina: uma ao lado da capela e outra no fim das barracas de artesanato, a caminho de La Puntilla. Daqui, o cais fica a 150 m (4 min)."
     }
   ],
   "en": [
@@ -419,7 +419,7 @@ const TX = {
       "c": [
         "H:Horseback rides with local guides"
       ],
-      "x": "A small chapel, to see from the outside. There are two horseback-ride departures with local Quila Quina guides: one next to the chapel and one at the end of the craft stalls, on the way to La Puntilla. From here, the pier is 150 m (4 min) away."
+      "x": "A small chapel, always closed, to see from the outside. There are two horseback-ride departures with local Quila Quina guides: one next to the chapel and one at the end of the craft stalls, on the way to La Puntilla. From here, the pier is 150 m (4 min) away."
     }
   ]
 };
